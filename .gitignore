@@ -1,0 +1,10 @@
+Ignore executable files
+*.exe
+*.out
+
+Ignore runtime data files
+accounts.txt
+temp.txt
+
+VS Code settings
+.vscode/
